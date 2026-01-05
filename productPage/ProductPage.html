@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .layout {
+            display: grid;
+            grid-template-rows: auto 1fr auto;
+            min-height: 100vh;
+            grid-template-columns: 250px 1fr;
+            grid-template-areas: "header header"
+                "sidebar container"
+                "footer footer";
+        }
+
+        .header {
+            grid-area: header;
+            display: flex;
+            flex-direction: row;
+            padding: 20px;
+            background-color: rgb(228, 93, 120);
+        }
+
+        a {
+            margin: 15px;
+            color: white;
+            text-decoration: none;
+        }
+
+        .sidebar {
+            grid-area: sidebar;
+            background-color: rgb(228, 198, 204);
+            text-align: center;
+        }
+
+        .sidebar ul li {
+            list-style: none;
+            padding: 10px;
+        }
+
+        .sidebar ul li a {
+            color: black;
+
+        }
+
+        .container {
+            grid-area: container;
+        }
+
+        .container .content1 {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .container .content1 .item {
+            padding: 5px;
+            margin: 10px;
+            text-align: center;
+        }
+        .container .content1 .item  button{
+             background-color: rgb(228, 93, 120);
+               color: white;
+               padding: 5px;
+               border: white;
+               border-radius: 5px;
+        }
+
+        .container .content1 .item:hover {
+            border: 1px solid black;
+            box-shadow: 5px 5px 10px gray;
+        }
+
+        .footer {
+            grid-area: footer;
+            padding: 20px;
+            color: white;
+            background-color: rgb(228, 93, 120);
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .item img {
+            width: 200px;
+            height: 200px;
+            padding: 20px;
+            margin: 10px;
+        }
+        @media(min-width:700px){
+            .layout{
+                 grid-template-columns: 250px 1fr;
+                 grid-template-areas: "header header"
+                "sidebar container"
+                "footer footer";
+            }
+        }
+        
+    </style>
+</head>
+
+
+<body>
+    <div class="layout">
+        <header class="header">
+            <section><a href="Home">HOME</a></section>
+            <section><a href="MEN">MEN</a></section>
+            <section><a href="WOMEN">WOMEN</a></section>
+            <section><a href="KIDS">KIDS</a></section>
+            <section><a href="GENZ">GENZ</a></section>
+            <div class="cart-icon">
+               <button style="padding: 5px;">🛒</button> 
+</div>
+
+        </header>
+        <aside class="sidebar">
+            <section style="padding: 20px;">
+                <h2 style="padding: 10px;">Categories</h2>
+                <ul>
+                    <li><a href="#">T-Shirts</a></li>
+                    <li><a href="#">Jeans</a></li>
+                    <li><a href="#">Jackets</a></li>
+                    <li><a href="#">Shoes</a></li>
+                    <li><a href="#">Accessories</a></li>
+                </ul>
+            </section>
+        </aside>
+
+        <main class="container">
+            <div class="content1">
+                <div class="item">
+                    <img src="p1.jpg" alt="">
+                    <h3 class="brand">Free Authority</h3>
+                    <p class="pname">T-Shirt</p>
+                    <p class="price">₹399</p>
+                        <button>Add to Cart</button>
+                </div>
+
+                <div class="item">
+                    <img src="p2.jpg" alt="">
+                      <h3 class="brand">Grid</h3>
+                    <p class="pname">Womens Wide Leg jeans</p>
+                    <p class="price">₹1499</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="item">
+                    <img src="p3.jpg" alt="">
+                      <h3 class="brand">Anouk</h3>
+                    <p class="pname">Embroidered Straight Kurta Set</p>
+                    <p class="price">₹1999</p>
+                    <button>Add to Cart</button>
+                </div>
+
+            </div>
+            <div class="content1">
+                <div class="item">
+                    <img src="p4.jpg" alt="">
+                      <h3 class="brand">Authority</h3>
+                    <p class="pname">Embroidered necklace</p>
+                    <p class="price">₹999</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="item">
+                    <img src="p5.jpg" alt="">
+                      <h3 class="brand">tanishq</h3>
+                    <p class="pname">Embroidered Eaerrings</p>
+                    <p class="price">₹499</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="item">
+                    <img src="p6.jpg" alt="">
+                      <h3 class="brand">Fastrack</h3>
+                    <p class="pname">Watch Mens</p>
+                    <p class="price">₹1999</p>t
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+        </main>
+        <footer class="footer">&copy; Shopping website</footer>
+    </div>
+</body>
+
+</html>

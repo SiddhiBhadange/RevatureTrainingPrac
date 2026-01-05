@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User Dashboard</title>
+</head>
+<body>
+  <h2>Your Dashboard</h2>
+
+  <!-- <img id="profilePic" width="120" style="border-radius:50%;"><br><br>
+
+  <p><b>First Name:</b> <span id="dFirst"></span></p>
+  <p><b>Last Name:</b> <span id="dLast"></span></p>
+  <p><b>Email:</b> <span id="dEmail"></span></p>
+  <p><b>Phone:</b> <span id="dPhone"></span></p>
+
+  
+  document.getElementById("dFirst").innerText = localStorage.getItem("first");
+  document.getElementById("dLast").innerText = localStorage.getItem("last");
+  document.getElementById("dEmail").innerText = localStorage.getItem("email");
+  document.getElementById("dPhone").innerText = localStorage.getItem("phone");
+  
+  const photo = localStorage.getItem("photo");
+  if(photo){
+    document.getElementById("profilePic").src = photo;
+    } else {
+        document.getElementById("profilePic").src = "https://via.placeholder.com/120";
+        } -->
+        <button onclick="logout()">Logout</button>
+        <script>
+
+    function logout(){
+      window.location.href = "index.html";
+    }
+  </script>
+</body>
+</html>

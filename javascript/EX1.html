@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 1</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function welcomemsg(a, b) {
+            alert("welocme!!!");
+            console.log("Click the Button");
+            return a + b;
+        }
+        console.log(welcomemsg(10, 20));
+
+        function addNumber() {
+            let a = document.getElementsByTagName("input")[0].value;
+            let b = document.getElementsByTagName("input")[1].value;
+            document.getElementById("result").innerHTML = parseInt(a) + parseInt(b);
+
+        }
+    </script>
+</head>
+
+<body>
+    <h2>Welcome to Excercise</h2>
+    <p>this is simple HTML document for Exercise 1</p>
+
+    <input type="number" placeholder="enter first number: "><br>
+    <input type="number" placeholder="enter second number: ">
+    <br>
+    <button onclick="addNumber()">Add</button>
+    <p>the sum is : <span id="result"></span></p>
+</body>
+
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+       <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+ 
+</head>
+<body>
+<button id="btn">Hide Text</button>
+<button id="btn2">Hide List</button>
+ 
+<script>
+    $(document).ready(function () {
+        $("#btn").click(function () {
+        $("p").css("color", "red");
+        $("h2").hide();
+        $(".box").hide();
+        $(".item").hide();
+    });
+});
+$(document).ready(function () {
+    $("#btn2").click(function () {
+        $(".item").show();
+        });
+    })
+</script>
+    <p>Hello, this is jQuery!!</p>
+    <h2>this is h2 text</h2>
+  
+    <div class="box w-25">
+        Box
+    </div>
+    <div class="item">
+        <ul>City Names
+            <br>
+            <ol>1.mumbai</ol>
+            <ol>2.nagpur</ol>
+            <ol>3.nashik</ol>
+            <ol>4.Latur</ol>
+            <ol>5.pune</ol>
+        </ul>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Call Back</title>
+</head>
+<body>
+    <script>
+        function infinite(){
+            infinite();
+        }
+             console.log("started")
+            setTimeout(()=>{
+             console.log("calling infinite()");
+              infinite();
+              console.log("end infinite()"); // This line will never be reached
+
+            },300);
+        
+    </script>
+</body>
+</html>

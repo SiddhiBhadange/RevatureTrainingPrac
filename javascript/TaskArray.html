@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text" id="number" placeholder="Enter number">
+    <button onclick="Add()">Add</button>
+    <p>Numbers: <span id="result"></span></p>
+
+    <button onclick="Sum()">Sum</button>
+    <p>Sum: <span id="sum"></span></p>
+
+    <button onclick="Max()">Max</button>
+    <p>Max: <span id="max"></span></p>
+
+    <script>
+        let numbers = [];
+
+        function Add() {
+            let value = document.getElementById("number").value;
+
+            if (value !== "") {
+                numbers.push(Number(value)); // convert to number
+                document.getElementById("result").innerHTML = numbers.join(", ");
+                document.getElementById("number").value = "";
+            }
+        }
+
+        function Sum() {
+            let total = numbers.reduce((a, b) => a + b, 0);
+            document.getElementById("sum").innerHTML = total;
+        }
+
+        function Max() {
+            if (numbers.length === 0) return;
+
+            const maxvalue = numbers.reduce((x, y) => x > y ? x : y);
+            document.getElementById("max").innerHTML = maxvalue;
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEW YEAR 2026</title>
+
+  <style>
+    /* Remove scrollbars & default spacing */
+    html, body{
+      margin: 0;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    /* Background */
+    body{
+      background-image: url("NY.jpg");
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-size: cover;
+
+      display: flex;
+      justify-content: center;   /* center card horizontally */
+      align-items: center;       /* center card vertically */
+      font-family: Arial, sans-serif;
+    }
+
+    /* Card container */
+    .card{
+      width: 90%;
+      max-width: 420px;
+      text-align: center;
+      color: white;
+    }
+
+    /* Message paragraph */
+    .msg{
+      font-size: 18px;
+      line-height: 1.4;
+      margin-bottom: 24px;
+    }
+
+    /* HAPPY NEW YEAR text */
+    .main{
+      font-family: 'Franklin Gothic Medium','Arial Narrow',Arial,sans-serif;
+      font-size: 52px;
+      line-height: 1.1;
+      margin: 0;
+      word-wrap: break-word;
+    }
+
+    /* Responsive heading size */
+    @media (min-width: 768px){
+      .main{ font-size: 64px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <p class="msg">
+      Here's to more laughter, shared memories, and quiet moments
+      in the coming year...
+    </p>
+
+    <h1 class="main">
+      HAPPY<br>
+      NEW<br>
+      YEAR<br>
+      2026
+    </h1>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let names = ["siddhi", "shreya", "pratiksha", "Geeta"];
+
+        for (let i = 0; i <= names.length; i++) {
+            console.log(names[i]);
+        }
+
+
+
+        let fruits = [];
+
+        function addfruits() {
+            let addfruit = document.getElementById("fruit").value;
+
+            if (addfruit !== "") {
+                fruits.push(addfruit);
+                document.getElementById("result").innerHTML = fruits.join(", ");
+                document.getElementById("fruit").value = "";
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <input type="text" id="fruit" placeholder="insert fruits">
+    <button onclick="addfruits()">add</button>
+    <p>The result is: <span id="result"></span></p>
+</body>
+
+</html>

@@ -1,0 +1,18 @@
+<script>
+    var x = 1;
+    let y = 2;
+    const z = 3;
+
+    function displayVariable() {
+        console.log("var x", x);
+        x++;
+        console.log(" x after increment", x);
+        console.log("let y", y);
+        y++;
+        console.log(" y after increment", y);
+        console.log("const z", z);
+        z++;
+        console.log(" z after increment", z); //error : const variable can't reassign not make any changes in value
+    }
+    displayVariable();
+</script>

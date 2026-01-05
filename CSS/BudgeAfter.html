@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .box,.box1 {
+            position: relative;
+            padding: 5px;
+            border: 1px solid black;
+            margin: 10px;
+            text-align: center;
+        }
+
+        .box::after {
+            content: "20 % off";
+            position: absolute;
+            top: 0.25rem;
+            right: 0.25rem;
+            background: crimson;
+            color: wheat;
+            padding: 0.25rem 0.5rem;
+            font-size: 0.8rem;
+            border-radius: 4px;
+        }
+        .box1 ::after{
+           content: "50 % off";
+            position: absolute;
+            top: 0.25rem;
+            right: 0.25rem;
+            background: rgb(67, 220, 20);
+            color: wheat;
+            padding: 0.25rem 0.5rem;
+            font-size: 0.8rem;
+            border-radius: 4px;  
+        }
+           .box:hover,.box1:hover{
+          box-shadow: 5px 5px 10px gray;
+    }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box">
+            <img src="img1.jpg" alt="Not found" style="width: 290px; height: 250px;">
+            <h3>Grocery</h3>
+            <p>Your grocery essentials available here.</p>
+        </div>
+
+        <div class="box1">
+            <img src="img2.jpg" alt="Not found" style="width: 290px; height: 250px;">
+            <h3>Shopping</h3>
+            <p>Find the best shopping deals.</p>
+        </div>
+
+        <div class="box">
+            <img src="img3.jpg" alt="Not found" style="width: 290px; height: 250px;">
+            <h3>Food</h3>
+            <p>Delicious food for every taste.</p>
+        </div>
+
+        <div class="box">
+            <img src="img4.jpg" alt="Not found" style="width: 290px; height: 250px;">
+            <h3>Vegetables</h3>
+            <p>Fresh vegetables daily.</p>
+        </div>
+
+    </div>
+</body>
+
+</html>

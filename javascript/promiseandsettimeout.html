@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promise and setTimeout</title>
+</head>
+<body>
+    <script>
+        console.log("Start");
+        
+        setTimeout(() => {
+            console.log("Timeout executed");
+        }, 0);
+        
+                Promise.resolve().then(() => {
+                    console.log("Promise resolved");
+                });
+
+        console.log("End");
+        console.log("Nested promises");
+ Promise.resolve().then(()=>{
+  console.log("Inside Promise 1.");
+    Promise.resolve().then(()=>{
+      console.log("Promise 2.");
+    });
+ });
+
+ console.log("Started");
+  setTimeout(()=>{
+    console.log("......Time out...");
+  },0);
+ Promise.resolve().then(()=>{
+  console.log("Promise inside");
+ });
+ console.log('ended');
+
+
+ console.log("Nested promises");
+ Promise.resolve().then(()=>{
+  console.log("Inside Promise 1.");
+    Promise.resolve().then(()=>{
+      console.log("Promise 2.");
+    });
+ });
+ console.log("setTimeout inside promise");
+ Promise.resolve().then(() =>{
+  console.log("Promise");
+ 
+  setTimeout(() =>{
+    console.log("Timeout")
+  })
+ })
+
+ 
+ console.log("Async behaviour in event loop")
+ async function test()
+ {
+console.log("First statement");
+ await Promise.resolve();
+ console.log("Second statement");
+ }
+test();
+console.log("Second statement");
+    </script>
+</body>
+</html>

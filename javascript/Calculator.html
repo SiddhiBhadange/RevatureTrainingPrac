@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+
+    <script>
+        function Addition() {
+            let a = Number(document.getElementsByTagName("input")[0].value);
+            let b = Number(document.getElementsByTagName("input")[1].value);
+            document.getElementById("result").innerText = a + b;
+        }
+
+        function Subtraction() {
+            let a = Number(document.getElementsByTagName("input")[0].value);
+            let b = Number(document.getElementsByTagName("input")[1].value);
+            document.getElementById("result").innerText = a - b;
+        }
+
+        function Multiplication() {
+            let a = Number(document.getElementsByTagName("input")[0].value);
+            let b = Number(document.getElementsByTagName("input")[1].value);
+            document.getElementById("result").innerText = a * b;
+        }
+
+        function Division() {
+            let a = Number(document.getElementsByTagName("input")[0].value);
+            let b = Number(document.getElementsByTagName("input")[1].value);
+            document.getElementById("result").innerText = a / b;
+        }
+    </script>
+</head>
+
+<body>
+    <input type="number" placeholder="First Number"><br>
+    <input type="number" placeholder="Second Number"><br> <br>
+    <button onclick="Addition()">+</button>&nbsp;
+    <button onclick="Subtraction()">-</button>&nbsp;
+    <button onclick="Multiplication()">*</button>&nbsp;
+    <button onclick="Division()">/</button>&nbsp;
+    <p>The result : <span id="result"></span></p>
+</body>
+
+</html>
